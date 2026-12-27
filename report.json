@@ -1,0 +1,56 @@
+{
+  "counts": {
+    "conflict:request+approve": 1,
+    "inactive_with_grants": 1,
+    "sensitive:approve": 1
+  },
+  "omitted": null,
+  "users": [
+    {
+      "paths": {
+        "approve": [
+          "lead",
+          "approver"
+        ],
+        "request": [
+          "lead",
+          "buyer"
+        ],
+        "view": [
+          "lead",
+          "approver",
+          "staff"
+        ]
+      },
+      "review": [
+        "conflict:request+approve",
+        "sensitive:approve"
+      ],
+      "subject": "demo-a"
+    },
+    {
+      "paths": {
+        "request": [
+          "buyer"
+        ],
+        "view": [
+          "buyer",
+          "staff"
+        ]
+      },
+      "review": [
+        "inactive_with_grants"
+      ],
+      "subject": "demo-b"
+    },
+    {
+      "paths": {
+        "view": [
+          "staff"
+        ]
+      },
+      "review": [],
+      "subject": "demo-c"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "groups": {
+    "staff": {"grants": ["view"]},
+    "buyer": {"inherits": ["staff"], "grants": ["request"]},
+    "lead": {"inherits": ["buyer", "approver"]},
+    "approver": {"inherits": ["staff"], "grants": ["approve"]}
+  },
+  "users": {
+    "demo-a": {"active": true, "groups": ["lead"]},
+    "demo-b": {"active": false, "groups": ["buyer"]},
+    "demo-c": {"active": true, "groups": ["staff"]}
+  },
+  "conflicts": [["request", "approve"]],
+  "sensitive": ["approve"]
+}
